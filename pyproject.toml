@@ -27,6 +27,6 @@ dependencies = [
     "yamllint>=1.38.0",
     "molecule>=26.11.0",
     "molecule-plugins[docker]>=26.11.0",
-    "antsibull-changelog>=0.37.0",
+    "antsibull-changelog>=0.38.0",
     "ansible>=15.0.0,<16",
 ]
