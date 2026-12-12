@@ -6,7 +6,7 @@ requires-python = ">=3.14"
 # only (its major is the year). Run `task deps:upgrade` to refresh both.
 dependencies = [
     # for better Ansible password_hash() support
-    "passlib>=1.7.4,<2",
+    "passlib>=1.9.6,<2",
     "bcrypt>=5.0.0,<6",
     # openshift is a requirement of the k8s Ansible module
     "openshift>=0.13.2,<0.14",
