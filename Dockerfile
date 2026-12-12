@@ -5,7 +5,7 @@
 FROM ghcr.io/astral-sh/uv:0.13.9-python3.15-alpine3.23 AS uv
 
 # Latest version: https://hub.docker.com/_/python/tags
-FROM python:3.14.10-alpine3.24 AS ansible
+FROM python:3.14.11-alpine3.25 AS ansible
 
 ENV HOME=/home
 
@@ -21,16 +21,16 @@ RUN apk add --no-cache --no-progress \
         bash~=5.3 \
         curl~=8.23 \
         openssl~=3.5 \
-        git~=2.54 \
-        openssh-client-default~=10.3 \
+        git~=2.56 \
+        openssh-client-default~=10.6 \
         jq~=1.8 \
-        gnupg~=2.4 \
+        gnupg~=2.5 \
         pass~=1.7 \
         rsync~=3.5 \
         sshpass~=1.10 \
         sudo~=1.9 \
         unzip~=6.0 \
-        docker-cli~=29.9 \
+        docker-cli~=29.10 \
         sops~=3.12 \
     && chmod 777 -R "$HOME" \
     && seq 500 1999 | awk '{printf "user:x:%d:%d::/home:/sbin/nologin\n",$1,$1}' >> /etc/passwd \
