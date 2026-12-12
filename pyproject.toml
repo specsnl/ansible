@@ -28,5 +28,5 @@ dependencies = [
     "molecule>=26.11.0",
     "molecule-plugins[docker]>=26.11.0",
     "antsibull-changelog>=0.37.0",
-    "ansible>=15.0.0,<16",
+    "ansible>=15.1.0,<16",
 ]
