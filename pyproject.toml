@@ -7,7 +7,7 @@ requires-python = ">=3.14"
 dependencies = [
     # for better Ansible password_hash() support
     "passlib>=1.9.6,<2",
-    "bcrypt>=5.0.0,<6",
+    "bcrypt>=5.1.0,<6",
     # openshift is a requirement of the k8s Ansible module
     "openshift>=0.13.2,<0.14",
     # needed for Ansible k8s module's validate support
@@ -23,10 +23,10 @@ dependencies = [
     # needed for the UpCloud Ansible collection (upcloud.cloud)
     "upcloud-api>=2.9.0,<3",
     # misc tooling
-    "ansible-lint>=26.11.0",
+    "ansible-lint>=26.11.1",
     "yamllint>=1.38.0",
-    "molecule>=26.11.0",
+    "molecule>=26.12.0",
     "molecule-plugins[docker]>=26.11.0",
-    "antsibull-changelog>=0.37.0",
+    "antsibull-changelog>=0.38.0",
     "ansible>=15.1.0,<16",
 ]
