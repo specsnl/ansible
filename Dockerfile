@@ -2,7 +2,7 @@
 # check=error=true
 
 # Latest version: https://github.com/astral-sh/uv/releases
-FROM ghcr.io/astral-sh/uv:0.13.15-python3.15-alpine3.23 AS uv
+FROM ghcr.io/astral-sh/uv:0.14.0-python3.15-alpine3.23 AS uv
 
 # Latest version: https://hub.docker.com/_/python/tags
 FROM python:3.14.11-alpine3.25 AS ansible
@@ -19,7 +19,7 @@ SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
 
 RUN apk add --no-cache --no-progress \
         bash~=5.3 \
-        curl~=8.23 \
+        curl~=8.24 \
         openssl~=3.5 \
         git~=2.56 \
         openssh-client-default~=10.6 \
@@ -49,9 +49,9 @@ FROM ansible AS k8s
 ARG TARGETARCH
 
 # Latest version of Kubectl at the moment: https://dl.k8s.io/release/stable.txt
-ARG KUBECTL_VERSION=v1.37.4
-ARG KUBECTL_SHA256_AMD64=dbb78632a3ce9f64c5dbe98bf4200d3063ef67f806745cdf95caf0e1497f4ca8
-ARG KUBECTL_SHA256_ARM64=266da77a984d697e61062c7e37ddfee81b95804913ea7e564a9188a04784d871
+ARG KUBECTL_VERSION=v1.38.0
+ARG KUBECTL_SHA256_AMD64=1926169e7cc6b4db41157ea544fb523ef2bf610602d2685839e5628fea9c6cdd
+ARG KUBECTL_SHA256_ARM64=221b7e17e75568a6b65f8c73e8c2db5392784c0083328b83e9c80e603817eee0
 
 # Latest version of kubectx/kubens at the moment: https://api.github.com/repos/ahmetb/kubectx/releases/latest
 ARG KUBECTX_VERSION=v0.11.0
