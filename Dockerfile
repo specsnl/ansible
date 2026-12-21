@@ -19,7 +19,7 @@ SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
 
 RUN apk add --no-cache --no-progress \
         bash~=5.3 \
-        curl~=8.23 \
+        curl~=8.24 \
         openssl~=3.5 \
         git~=2.56 \
         openssh-client-default~=10.6 \
